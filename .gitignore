@@ -1,0 +1,23 @@
+# KiCad local settings
+*.kicad_prl
+
+# KiCad backups
+*-bak
+*.bak
+*.tmp
+
+# KiCad history
+.history/
+
+# Gerber outputs
+*.gbr
+*.gbrjob
+*.drl
+*.zip
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
